@@ -25,7 +25,7 @@ function App() {
 
   // Fetch datasets from backend
   useEffect(() => {
-    fetch('http://127.0.0.1:8000/api/frequencies')
+    fetch('/api/frequencies')
       .then(res => {
         if (!res.ok) throw new Error('API Fail');
         return res.json();
@@ -52,7 +52,7 @@ function App() {
       time: filterTime,
       sample_type: filterSampleType
     });
-    fetch(`http://127.0.0.1:8000/api/pvalues?${params.toString()}`)
+    fetch(`/api/pvalues?${params.toString()}`)
       .then(res => res.json())
       .then(json => {
         setPValues(json);

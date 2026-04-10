@@ -20,7 +20,7 @@ function Sidebar({
         </select>
       </div>
 
-      <h3 style={{ fontSize: '13px', fontWeight: 'bold', color: '#4a5568', textTransform: 'uppercase', letterSpacing: '0.5px', paddingBottom: '0px', marginBottom: '15px' }}>GLOBAL CONTEXT DEMOGRAPHIC</h3>
+      <h3 style={{ fontSize: '13px', fontWeight: 'bold', color: '#4a5568', textTransform: 'uppercase', letterSpacing: '0.5px', paddingBottom: '0px', marginBottom: '15px' }}>GLOBAL CONTEXT</h3>
 
       {/* Context */}
       <div className="filter-group" style={{ marginBottom: '15px' }}>
