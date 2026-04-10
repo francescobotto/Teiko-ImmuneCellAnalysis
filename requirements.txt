@@ -1,0 +1,6 @@
+pandas
+scipy
+seaborn
+matplotlib
+fastapi
+uvicorn
