@@ -1,4 +1,4 @@
-# Teiko Tecnical Task
+# Teiko Technical Task
 
 **Project Idea**: Interactive dashboard for visualizing and analyzing clinical trial data for melanoma patients treated with miraclib.
 
